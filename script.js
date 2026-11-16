@@ -148,17 +148,19 @@ if (!reduce) {
   addEventListener("resize", onScroll);
   onScroll();
 } else { fill.style.transform = "none"; }
+// Musique
 const musique = document.getElementById("musique");
-
-  if (musique) {
-    musique.volume = 0.5;
-    musique.play()
-      .then(() => console.log("Musique démarrée"))
-      .catch(err => console.error("Erreur musique :", err));
-  }
+if (musique) {
+  musique.volume = 0.5;
+  musique.addEventListener("error", () =>
+    console.error("MP3 introuvable ou illisible :", musique.currentSrc));
+}
 
 // Ouverture de l'enveloppe
 $("#openBtn").addEventListener("click", () => {
+  if (musique) {
+    musique.play().catch(err => console.error("Erreur musique :", err));
+  }
   const wait = reduce ? 0 : 1;
   $("#openBtn").classList.add("hide");
   $(".env").classList.add("open");
