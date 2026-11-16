@@ -55,8 +55,8 @@ plus que les premières. » — Job 42:12.`
     {h: "14h00", t: "Accueil des invités", d: "Accueil et installation à l’Église Marie-Auxiliatrice de Menontin"},
     {h: "14h30", t: "Cérémonie", d: "Messe de mariage"},
     {h: "17h00", t: "Cocktail", d: "Photos et moments de partage"},
-    {h: "17h30", t: "Arrivée des mariés", d: "Entrée magestieuse des mariés"},
-    {h: "18h00", t: "Dîner et soirée", d: "Repas, discours, animation d'orquestre et danse"}
+    {h: "17h30", t: "Arrivée des mariés", d: "Entrée majestieuse des mariés"},
+    {h: "18h00", t: "Dîner et soirée", d: "Repas, discours, animation d'orchestre et danse"}
   ],
 
   placeKicker: "Où nous retrouver", placeTitle: "Messe : Eglise catholique Marie-Auxiliatrice menontin",
@@ -65,7 +65,7 @@ plus que les premières. » — Job 42:12.`
   infoKicker: "Bon à savoir", infoTitle: "Informations pratiques",
   infos: [
     {k: "Tenue", t: " Chic et Élégante", d: "Theme: crème, marron."},
-    {k: "Cadeaux",t: "Nous preferions une contribution financière", d: " Une enveloppe est à votre discretion."}
+    {k: "Cadeaux",t: "Nous préfererions une contribution financière", d: " Une enveloppe est à votre discretion."}
   ],
 
   rsvpKicker: "Réponse", rsvpTitle: "Confirmez votre présence",
@@ -179,6 +179,6 @@ $("#rsvpForm").addEventListener("submit", e => {
   e.preventDefault();
   const f = new FormData(e.target);
   const msg = `Bonjour, c'est ${f.get("nom")}. ${f.get("presence")} (${f.get("nb")} personne(s)).` + (f.get("msg") ? `\n${f.get("msg")}` : "");
-  const url = `https://wa.me/${CONFIG.rsvpWhatsApp}?text=${encodeURIComponent(msg)})`;
+  const url = `https://wa.me/${CONFIG.rsvpWhatsApp}?text=${encodeURIComponent(msg)}`;
   location.href = url;
 });
