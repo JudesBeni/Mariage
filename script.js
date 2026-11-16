@@ -62,6 +62,10 @@ plus que les premières. » — Job 42:12.`
   placeKicker: "Où nous retrouver", placeTitle: "Messe : Eglise catholique Marie-Auxiliatrice menontin",
   venue: "Reception : Salle des fetes Palace Royale", address: "Zogbo,rue de la pharmacie Renouveau,en face du 10em arrondissement, Cotonou",
   placeNote: "Un parking est disponible sur place.",
+  mapLabel: "Voir l'itinéraire",
+  mapUrl: "https://www.google.com/maps/search/?api=1&query=" +
+        encodeURIComponent("Salle des fêtes Palace Royale, Zogbo, Cotonou"),
+  
   infoKicker: "Bon à savoir", infoTitle: "Informations pratiques",
   infos: [
     {k: "Tenue", t: " Chic et Élégante", d: "Theme: crème, marron."},
