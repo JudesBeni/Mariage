@@ -186,3 +186,18 @@ $("#rsvpForm").addEventListener("submit", e => {
   const url = `https://wa.me/${CONFIG.rsvpWhatsApp}?text=${encodeURIComponent(msg)}`;
   location.href = url;
 });
+
+const music = document.getElementById('music');
+const musicBtn = document.getElementById('musicBtn');
+
+document.getElementById('openBtn').addEventListener('click', () => {
+  music.volume = 0.6;
+  music.play()
+    .then(() => { musicBtn.hidden = false; })
+    .catch(err => console.log('Lecture bloquée :', err));
+});
+
+musicBtn.addEventListener('click', () => {
+  if (music.paused) { music.play(); musicBtn.textContent = '♪'; }
+  else { music.pause(); musicBtn.textContent = '✕'; }
+});
