@@ -154,16 +154,23 @@ if (!reduce) {
 } else { fill.style.transform = "none"; }
 // Musique
 const musique = document.getElementById("musique");
+const musicBtn = document.getElementById("musicBtn");
 if (musique) {
   musique.volume = 0.5;
   musique.addEventListener("error", () =>
     console.error("MP3 introuvable ou illisible :", musique.currentSrc));
 }
+musicBtn.addEventListener("click", () => {
+  if (musique.paused) { musique.play(); musicBtn.textContent = "♪"; }
+  else { musique.pause(); musicBtn.textContent = "✕"; }
+});
 
 // Ouverture de l'enveloppe
 $("#openBtn").addEventListener("click", () => {
   if (musique) {
-    musique.play().catch(err => console.error("Erreur musique :", err));
+    musique.play()
+      .then(() => { musicBtn.hidden = false; })
+      .catch(err => console.error("Erreur musique :", err));
   }
   const wait = reduce ? 0 : 1;
   $("#openBtn").classList.add("hide");
@@ -185,19 +192,4 @@ $("#rsvpForm").addEventListener("submit", e => {
   const msg = `Bonjour, c'est ${f.get("nom")}. ${f.get("presence")} (${f.get("nb")} personne(s)).` + (f.get("msg") ? `\n${f.get("msg")}` : "");
   const url = `https://wa.me/${CONFIG.rsvpWhatsApp}?text=${encodeURIComponent(msg)}`;
   location.href = url;
-});
-
-const music = document.getElementById('music');
-const musicBtn = document.getElementById('musicBtn');
-
-document.getElementById('openBtn').addEventListener('click', () => {
-  music.volume = 0.6;
-  music.play()
-    .then(() => { musicBtn.hidden = false; })
-    .catch(err => console.log('Lecture bloquée :', err));
-});
-
-musicBtn.addEventListener('click', () => {
-  if (music.paused) { music.play(); musicBtn.textContent = '♪'; }
-  else { music.pause(); musicBtn.textContent = '✕'; }
 });
