@@ -48,7 +48,7 @@ plus que les premières. » — Job 42:12.`
 ],
 
   galKicker: "Souvenirs", galTitle: "Notre galerie",
-  gallery: ["Photo/galerie1.jpeg","Photo/galerie2.jpeg","Photo/galerie3.jpeg","Photo/galerie4.jpeg","Photo/galerie5.jpeg","Photo/galerie6.jpg"],
+  gallery: ["Photo/galerie1.jpeg","Photo/galerie2.jpeg","Photo/galerie3.jpeg","Photo/galerie4.jpeg","Photo/galerie5.jpeg","Photo/galerie6.jpeg"],
 
   progKicker: "La journée", progTitle: "Le programme",
   program: [
