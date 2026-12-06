@@ -6,7 +6,7 @@ const CONFIG = {
   openLabel: "Ouvrir notre invitation",
   heroKicker: "Nous nous marions",
   welcome: "Avec une immense joie, nous vous invitons à célébrer le plus beau jour de notre vie.",
-
+<p class="cinzel" style="margin-top:2rem;color:#e8c3a8">Veuillez défiler vers le bas ↓</p>
   storyKicker: "Depuis le début", storyTitle: "Notre histoire",
  story: [
   {
