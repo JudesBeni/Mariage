@@ -1,5 +1,5 @@
 const CONFIG = {
-  name1: "Fadhel Judes Ahounou", name2: "Sena Diane Vodounou",
+  name1: "Sena Diane Vodounou", name2: "Fadhel Judes Ahounou",
   cardNames: "Fafa & Nana", initials: "F & D",
   date: "02 · 01 · 2027", dateLong: "02 Janvier 2027",
   dateTarget: "2027-01-02T14:00:00",           // date et heure du compte à rebours
