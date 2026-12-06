@@ -6,7 +6,7 @@ const CONFIG = {
   openLabel: "Ouvrir notre invitation",
   heroKicker: "Nous nous marions",
   welcome: "Avec une immense joie, nous vous invitons à célébrer le plus beau jour de notre vie.",
-<p class="cinzel" style="margin-top:2rem;color:#e8c3a8">Veuillez défiler vers le bas ↓</p>
+
   storyKicker: "Depuis le début", storyTitle: "Notre histoire",
  story: [
   {
@@ -46,7 +46,7 @@ et nous croyons que le plus beau reste encore à venir.
 plus que les premières. » — Job 42:12.`
   }
 ],
-
+<p class="cinzel" style="margin-top:2rem;color:#e8c3a8">Veuillez défiler vers le bas ↓</p>
   galKicker: "Souvenirs", galTitle: "Notre galerie",
   gallery: ["Photo/galerie1.jpeg","Photo/galerie2.jpeg","Photo/galerie3.jpeg","Photo/galerie4.jpeg","Photo/galerie5.jpeg","Photo/galerie6.jpeg"],
 
