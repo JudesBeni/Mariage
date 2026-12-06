@@ -75,7 +75,7 @@ plus que les premières. » — Job 42:12.`
   rsvpText: "Merci de nous faire savoir si vous serez des nôtres.",
   rsvpButton: "Envoyer ma réponse",
   rsvpWhatsApp: "14387654038",                              //  (numéro international sans + ni espaces)
-  deadline: "Date limite de réponse : 10 Décembre 2026",
+  deadline: "Date limite de réponse : 15 Décembre 2026",
 
   thanks: "Merci de faire partie de notre histoire",
   hashtag: "#FadhelJudesEtSenaDiane2027"
